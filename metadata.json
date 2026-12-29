@@ -1,0 +1,6 @@
+{
+  "name": "Book India",
+  "description": "Minimalist pan-India travel booking platform for domestic flights, Indian Railways trains, intercity buses, and curated hotels across India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
